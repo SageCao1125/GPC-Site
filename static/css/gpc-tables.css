@@ -1,0 +1,179 @@
+.result-table {
+  min-width: 0;
+  margin: 1.75rem 0 2.75rem;
+  color: var(--muted);
+}
+
+.result-table__caption {
+  margin: 0;
+  padding: 0 0 0.85rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  scroll-margin-top: 1rem;
+}
+
+.result-table__caption strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.result-table__scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  border-block-start: 2px solid var(--ink);
+  border-block-end: 1px solid var(--line);
+  overscroll-behavior-inline: contain;
+  scrollbar-color: #868780 var(--wash);
+}
+
+.result-table__scroll:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.result-table .table {
+  width: 100%;
+  min-width: 46rem;
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  color: var(--ink);
+  background-color: var(--paper);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+}
+
+.result-table--robotwin .table {
+  min-width: 50rem;
+}
+
+.result-table--weights .table {
+  min-width: 52rem;
+}
+
+.result-table .table :is(th, td) {
+  padding: 0.68rem 0.55rem;
+  vertical-align: middle;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.result-table .table :is(thead tr:first-child, tbody tr) > :first-child {
+  padding-left: 1rem;
+}
+
+.result-table .table :is(thead tr:first-child, tbody tr) > :last-child {
+  padding-right: 1rem;
+}
+
+.result-table .table thead th {
+  color: var(--ink);
+  background-color: var(--paper);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.result-table .table thead th[colspan] {
+  border-bottom-color: #a3a69e;
+}
+
+.result-table .table thead tr + tr th {
+  padding-top: 0.4rem;
+  padding-bottom: 0.5rem;
+}
+
+.result-table .table tbody tr {
+  --table-row: var(--paper);
+}
+
+.result-table .table tbody :is(th, td) {
+  background-color: var(--table-row);
+}
+
+.result-table .table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.result-table .table .result-table__group > :is(th, td) {
+  color: var(--ink);
+  background-color: var(--wash);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-align: left !important;
+}
+
+.result-table__group em {
+  font-style: normal;
+}
+
+.result-table .table tbody tr:not(.result-table__group) > :last-child:not(.result-table__best, .result-table__near) {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.result-table .table tbody tr > .result-table__best {
+  color: #573b24;
+  background-color: #efe2ce;
+  font-weight: 700;
+}
+
+.result-table .table tbody tr > .result-table__near {
+  color: #573b24;
+  background-color: #f8f0e4;
+}
+
+.result-table .table .result-table__delta {
+  color: var(--accent);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.result-table--robotwin .table thead th:not(:first-child),
+.result-table--weights .table thead th[colspan] {
+  overflow-wrap: anywhere;
+}
+
+.result-table--weights .table tbody td[rowspan] {
+  color: var(--ink);
+  background-color: var(--wash);
+  font-weight: 600;
+}
+
+.result-table--weights .table tbody tr > td:first-child:not([rowspan]) {
+  padding-left: 0.55rem;
+}
+
+.result-table--weights .table tbody tr + tr:has(> td[rowspan]) > td {
+  border-top: 1px solid var(--line);
+}
+
+.result-table__note {
+  margin: 0;
+  padding: 0.85rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+@media (hover: hover) {
+  .result-table .table tbody tr:not(.result-table__group):hover {
+    --table-row: var(--wash);
+  }
+}
+
+@media (max-width: 52rem) {
+  .result-table:is(.result-table--benchmarks, .result-table--robotwin) .table
+    :is(thead tr:first-child, tbody tr:not(.result-table__group)) > :first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    box-shadow: 1px 0 var(--line);
+  }
+
+  .result-table--benchmarks .table tbody tr:not(.result-table__group) > :first-child {
+    max-width: 9rem;
+    white-space: normal !important;
+  }
+}

@@ -33,6 +33,8 @@
         href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="./static/css/index.css">
   <link rel="stylesheet" href="./static/css/custom.css">
+  <link rel="stylesheet" href="./static/css/gpc.css">
+  <link rel="stylesheet" href="./static/css/gpc-tables.css">
   <link rel="icon" href="./static/images/favicon.png">
 
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
@@ -48,191 +50,175 @@
 <body>
 
 
-<div class="hero2">
-  <video autoplay loop muted playsinline class="hero2-video">
-    <source src="static/videos/full_screen.mp4" type="video/mp4">
-  </video>
-
-  <div class="hero2-overlay"></div>
-
-  <div class="hero2-text">
-    <h1 class="hero2-title"><span class="color-F">G</span>eneral <span class="color-C">P</span>olicy <span class="color-E">C</span>omposition</h1>
-    <h2 class="hero2-subtitle">
-      Improving Diffusion-based or Flow-based Robot Policies <br>via Test-time Distribution-level Composition
-    </h2>
-  </div>
-</div>
-
-
-<nav class="navbar" role="navigation" aria-label="main navigation">
-</nav>
-
-<!-- TODO: Paper Info -->
-<section class="hero">
-  <div class="hero-body">
-    <div class="container is-max-desktop">
-      <div class="columns is-centered">
-        <div class="column has-text-centered">
-          <h1 class="title is-1 publication-title">
-            Compose Your Policies!
-            <br>
-            <span class="is-size-2">
-              Improving Diffusion-based or Flow-based Robot Policies via Test-time Distribution-level Composition
-            </span>
-          </h1>
-          <div class="is-size-3 publication-conference" style="color: #8b0000; font-weight: bold; margin-top: -10px; margin-bottom: 20px;">
-            ICLR 2026
-          </div>          
-          <div class="is-size-5 publication-authors">
-            <span class="author-block">
-              <a href="https://sagecao1125.github.io/">Jiahang Cao</a><sup>*1,2,3</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://openreview.net/profile?id=~Yize_Huang1">Yize Huang</a><sup>*1,4</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://scholar.google.com/citations?user=q3x6KsgAAAAJ">Hanzhong Guo</a><sup>1</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://openreview.net/profile?id=~Rui_Zhang27">Rui Zhang</a><sup>1</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://openreview.net/profile?id=~Mu_Nan2">Mu Nan</a><sup>1</sup>,
-            </span>
-          </div>
-          <div class="is-size-5 publication-authors">
-            <span class="author-block">
-              <a href="https://scholar.google.com/citations?user=6nUpVxIAAAAJ&hl">Weijian Mai</a><sup>1</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://scholar.google.com/citations?user=DjQT_G0AAAAJ">Jiaxu Wang</a><sup>5</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://chaducheng.github.io/">Hao Cheng</a><sup>5</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://openreview.net/profile?id=~Jingkai_SUN1">Jingkai Sun</a><sup>1</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://openreview.net/profile?id=~Gang_Han1">Gang Han</a><sup>2</sup>,
-            </span>
-          </div>
-          <div class="is-size-5 publication-authors">
-            <span class="author-block">
-              <a href="https://openreview.net/profile?id=~Wen_Zhao2">Wen Zhao</a><sup>2</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://github.com/jonyzhang2023">Qiang Zhang</a><sup>2</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://openreview.net/profile?id=~Yijie_Guo3">Yijie Guo</a><sup>2</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://scholar.google.com/citations?user=jrX2FekAAAAJ">Qihao Zheng</a><sup>3</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://cf-song.github.io/">Chunfeng Song</a><sup>3</sup>,
-            </span>
-          </div>
-          <div class="is-size-5 publication-authors">
-            <span class="author-block">
-              <a href="https://scholar.google.com/citations?user=dGZ3vH8AAAAJ">Xiao Li</a><sup>4</sup>,
-            </span>
-            <span class="author-block">
-              <a href="http://luoping.me/">Ping Luo</a><sup>1</sup>,
-            </span>
-            <span class="author-block">
-              <a href="https://andrewluo.net/">Andrew F. Luo </a><sup>1\( \ddagger \)</sup>
-            </span>
-          </div>
-
-          <div class="is-size-5 publication-authors">
-            <span class="author-block"><sup>1</sup>The University of Hong Kong &nbsp;</span>
-            <span class="author-block"><sup>2</sup>Beijing Innovation Center of Humanoid Robotics &nbsp;</span>
-            <span class="author-block"><sup>3</sup>Shanghai AI Lab</span>
-          </div>
-          <div class="is-size-5 publication-authors">
-            <span class="author-block"><sup>4</sup>Shanghai Jiaotong University &nbsp;</span>
-            <span class="author-block"><sup>5</sup>The Hong Kong University of Science and Technology</span>
-          </div>
-          <div class="is-size-5 publication-authors">
-            <span class="author-block"><sup>*</sup>Equal contribution &nbsp;</span>
-            <span class="author-block"><sup>\(\ddagger\)</sup>Corresponding Author</span>
-          </div>
-
-          <div class="column has-text-centered">
-            <div class="publication-links">
-              <!-- PDF Link. -->
-              <span class="link-block">
-                <a href="static/files/GPC_paper.pdf"
-                  class="external-link button is-normal is-rounded is-dark"
-                  target="_blank">
-                  <span class="icon">
-                    <i class="fas fa-file-pdf"></i>
-                  </span>
-                  <span>Paper</span>
-                </a>
-              </span>
-              <span class="link-block">
-                <a href="https://arxiv.org/abs/2510.01068"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                      <i class="ai ai-arxiv"></i>
-                  </span>
-                  <span>arXiv</span>
-                </a>
-              </span>
-              <span class="link-block">
-                <a href="https://github.com/SageCao1125/GPC"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                      <i class="fab fa-github"></i>
-                  </span>
-                  <span>Code</span>
-                  </a>
-              </span>
-              <!-- Hugging Face Link. -->
-              <span class="link-block">
-                <a href="https://huggingface.co/papers/2510.01068"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <img src="./static/images/hf.svg" alt="Hugging Face" style="width: 80%;">
-                  </span>
-                  <span>Hugging Face</span>
-                  </a>
-              </span>
-              <!-- X Link. -->
-              <span class="link-block">
-                <a href="https://x.com/SAGE_1125/status/1975227851172704464"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <img src="./static/images/X.png" alt="Hugging Face" style="width: 80%;">
-                  </span>
-                  <span>Summary</span>
-                  </a>
-              </span>
-              <!-- Blue Sky Link. -->
-              <span class="link-block">
-                <a href="https://bsky.app/profile/sagecao.bsky.social/post/3m2jxj25fxc2b"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <img src="./static/images/Bluesky_Logo.png" alt="Hugging Face" style="width: 80%;">
-                  </span>
-                  <span>Bluesky</span>
-                  </a>
-              </span>
-            </div>
-          </div>
+<header class="project-masthead">
+  <div class="project-masthead__inner">
+    <div class="project-masthead__identity">
+      <p class="project-masthead__name">General Policy Composition</p>
+      <p class="project-masthead__description">Improving Diffusion-based or Flow-based Robot Policies via Test-time Distribution-level Composition</p>
+    </div>
+    <div class="project-masthead__feature">
+      <div class="publication-heading">
+        <h1 class="publication-title">
+          Compose Your Policies!
+          <span class="publication-subtitle">
+            Improving Diffusion-based or Flow-based Robot Policies via Test-time Distribution-level Composition
+          </span>
+        </h1>
+        <div class="publication-conference">
+          ICLR 2026
         </div>
+      </div>
+      <video autoplay loop muted playsinline class="project-masthead__video" poster="./static/images/full_screen.jpg" data-playback-rate="1.15">
+        <source src="static/videos/full_screen.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="publication-details">
+      <div class="publication-byline">
+        <div class="publication-authors">
+          <span class="author-block">
+            <a href="https://sagecao1125.github.io/">Jiahang Cao</a><sup>*1,2,3</sup>,
+          </span>
+          <span class="author-block">
+            <a href="https://openreview.net/profile?id=~Yize_Huang1">Yize Huang</a><sup>*1,4</sup>,
+          </span>
+          <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=q3x6KsgAAAAJ">Hanzhong Guo</a><sup>1</sup>,
+          </span>
+          <span class="author-block">
+            <a href="https://openreview.net/profile?id=~Rui_Zhang27">Rui Zhang</a><sup>1</sup>,
+          </span>
+          <span class="author-block">
+            <a href="https://openreview.net/profile?id=~Mu_Nan2">Mu Nan</a><sup>1</sup>,
+          </span>
+        </div>
+        <div class="publication-authors">
+          <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=6nUpVxIAAAAJ&hl">Weijian Mai</a><sup>1</sup>,
+          </span>
+          <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=DjQT_G0AAAAJ">Jiaxu Wang</a><sup>5</sup>,
+          </span>
+          <span class="author-block">
+            <a href="https://chaducheng.github.io/">Hao Cheng</a><sup>5</sup>,
+          </span>
+          <span class="author-block">
+            <a href="https://openreview.net/profile?id=~Jingkai_SUN1">Jingkai Sun</a><sup>1</sup>,
+          </span>
+          <span class="author-block">
+            <a href="https://openreview.net/profile?id=~Gang_Han1">Gang Han</a><sup>2</sup>,
+          </span>
+        </div>
+        <div class="publication-authors">
+          <span class="author-block">
+            <a href="https://openreview.net/profile?id=~Wen_Zhao2">Wen Zhao</a><sup>2</sup>,
+          </span>
+          <span class="author-block">
+            <a href="https://github.com/jonyzhang2023">Qiang Zhang</a><sup>2</sup>,
+          </span>
+          <span class="author-block">
+            <a href="https://openreview.net/profile?id=~Yijie_Guo3">Yijie Guo</a><sup>2</sup>,
+          </span>
+          <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=jrX2FekAAAAJ">Qihao Zheng</a><sup>3</sup>,
+          </span>
+          <span class="author-block">
+            <a href="https://cf-song.github.io/">Chunfeng Song</a><sup>3</sup>,
+          </span>
+        </div>
+        <div class="publication-authors">
+          <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=dGZ3vH8AAAAJ">Xiao Li</a><sup>4</sup>,
+          </span>
+          <span class="author-block">
+            <a href="http://luoping.me/">Ping Luo</a><sup>1</sup>,
+          </span>
+          <span class="author-block">
+            <a href="https://andrewluo.net/">Andrew F. Luo </a><sup>1\( \ddagger \)</sup>
+          </span>
+        </div>
+      </div>
+      <div class="publication-authors publication-affiliations">
+        <span class="author-block"><sup>1</sup>The University of Hong Kong &nbsp;</span>
+        <span class="author-block"><sup>2</sup>Beijing Innovation Center of Humanoid Robotics &nbsp;</span>
+        <span class="author-block"><sup>3</sup>Shanghai AI Lab</span>
+      </div>
+      <div class="publication-authors publication-affiliations">
+        <span class="author-block"><sup>4</sup>Shanghai Jiaotong University &nbsp;</span>
+        <span class="author-block"><sup>5</sup>The Hong Kong University of Science and Technology</span>
+      </div>
+      <div class="publication-authors publication-credits">
+        <span class="author-block"><sup>*</sup>Equal contribution &nbsp;</span>
+        <span class="author-block"><sup>\(\ddagger\)</sup>Corresponding Author</span>
+      </div>
+      <div class="publication-links">
+        <!-- PDF Link. -->
+        <span class="link-block">
+          <a href="static/files/GPC_paper.pdf"
+            class="external-link"
+            target="_blank">
+            <span class="icon">
+              <i class="fas fa-file-pdf"></i>
+            </span>
+            <span>Paper</span>
+          </a>
+        </span>
+        <span class="link-block">
+          <a href="https://arxiv.org/abs/2510.01068"
+             class="external-link">
+            <span class="icon">
+                <i class="ai ai-arxiv"></i>
+            </span>
+            <span>arXiv</span>
+          </a>
+        </span>
+        <span class="link-block">
+          <a href="https://github.com/SageCao1125/GPC"
+             class="external-link">
+            <span class="icon">
+                <i class="fab fa-github"></i>
+            </span>
+            <span>Code</span>
+            </a>
+        </span>
+        <!-- Hugging Face Link. -->
+        <span class="link-block">
+          <a href="https://huggingface.co/papers/2510.01068"
+             class="external-link">
+            <span class="icon">
+              <img src="./static/images/hf.svg" alt="Hugging Face" style="width: 80%;">
+            </span>
+            <span>Hugging Face</span>
+            </a>
+        </span>
+        <!-- X Link. -->
+        <span class="link-block">
+          <a href="https://x.com/SAGE_1125/status/1975227851172704464"
+             class="external-link">
+            <span class="icon">
+              <img class="publication-icon--dark" src="./static/images/X.png" alt="Hugging Face" style="width: 80%;">
+            </span>
+            <span>Summary</span>
+            </a>
+        </span>
+        <!-- Blue Sky Link. -->
+        <span class="link-block">
+          <a href="https://bsky.app/profile/sagecao.bsky.social/post/3m2jxj25fxc2b"
+             class="external-link">
+            <span class="icon">
+              <img src="./static/images/Bluesky_Logo.png" alt="Hugging Face" style="width: 80%;">
+            </span>
+            <span>Bluesky</span>
+            </a>
+        </span>
       </div>
     </div>
   </div>
-</section>
+</header>
 
-<section class="section">
+<section class="section project-section project-section--abstract">
   <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
+      <div class="column abstract-layout">
         <!--TODO: Abstract-->
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
@@ -266,19 +252,19 @@
 </section>
 
 <!-- Motivation. -->
-<section class="section">  
+<section class="section project-section project-section--motivation">
   <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-full-width">
         <h2 class="title is-3">Motivation</h2>
-        <div class="is-vcentered">
+        <div class="research-media research-media--video">
           <video
             src="./static/videos/motivations.mp4"
+            data-playback-rate="1.15"
             autoplay
             loop
             muted
-            playsinline
-            style="max-width: 100%; border-radius: 6px;">
+            playsinline>
           </video>
         </div>
         <div class="content has-text-justified">
@@ -298,7 +284,7 @@
 
 
 
-<section class="section">
+<section class="section project-section project-section--math">
   <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-full-width">
@@ -308,49 +294,51 @@
 
         <!-- ----------- Sub-section 1 ----------- -->
         <h3 class="title is-4">Overview</h3>
-        <div class="is-vcentered has-text-centered">
+        <div class="research-media">
           <img src="./static/images/math_overview_svg.png"
-               alt="Overview of GPC"
-               style="max-width: 110%; margin: 0 auto;">
+               alt="Overview of GPC">
         </div>
         <p class="content has-text-justified">
-          cOverview of Mathematics Foundation: </strong> We provide a high-level description of the math foundation of General Policy Composition framework,
+          Overview of Mathematics Foundation: </strong> We provide a high-level description of the math foundation of General Policy Composition framework,
           outlining how function-level (single step improvement) and system-level (overall trajectory improvement) analyses together motivate our approach.
         </p>
         <!-- ----------- Sub-section 2 ----------- -->
-        <h3 class="title is-4">Proposition 1: Function-level Single-step Improvement</h3>
-        <div class="is-vcentered has-text-centered">
-          <img src="./static/images/math_prop1.png"
-               alt="Function-level Proposition 1"
-               style="max-width: 70%; margin: 0 auto;">
-        </div>
-        <p class="content has-text-justified">
-          <strong>Proposition 1</strong> establishes that a proper <em>convex combination of distributional scores</em>
-          can yield a smaller single-step error than either individual score estimator.
-        </p>
+        <section class="theorem-excerpt" aria-labelledby="proposition-one">
+          <h3 class="title is-4" id="proposition-one">Proposition 1: Function-level Single-step Improvement</h3>
+          <div class="theorem-excerpt__plate" tabindex="0" role="region" aria-labelledby="proposition-one">
+            <img src="./static/images/math_prop1.png"
+                 alt="Function-level Proposition 1">
+          </div>
+          <p class="content has-text-justified">
+            <strong>Proposition 1</strong> establishes that a proper <em>convex combination of distributional scores</em>
+            can yield a smaller single-step error than either individual score estimator.
+          </p>
+        </section>
         <!-- ----------- Sub-section 3 ----------- -->
-        <h3 class="title is-4">Proposition 2: System-level Stability</h3>
-        <div class="is-vcentered has-text-centered">
-          <img src="./static/images/math_prop2.png"
-               alt="System-level Proposition 2 and Corollary"
-               style="max-width: 70%; margin: 0 auto;">
-        </div>
-        <p class="content has-text-justified">
-          <strong>Proposition 2</strong> leverages a Grönwall-type inequality to show that
-          the terminal error grows at most exponentially with the Lipschitz constants, and is directly bounded by the integrated score error.
-        </p>
+        <section class="theorem-excerpt" aria-labelledby="proposition-two">
+          <h3 class="title is-4" id="proposition-two">Proposition 2: System-level Stability</h3>
+          <div class="theorem-excerpt__plate" tabindex="0" role="region" aria-labelledby="proposition-two">
+            <img src="./static/images/math_prop2.png"
+                 alt="System-level Proposition 2 and Corollary">
+          </div>
+          <p class="content has-text-justified">
+            <strong>Proposition 2</strong> leverages a Grönwall-type inequality to show that
+            the terminal error grows at most exponentially with the Lipschitz constants, and is directly bounded by the integrated score error.
+          </p>
+        </section>
 
-        <h3 class="title is-4">Corollary: Tighter Terminal-state Bound</h3>
-        <div class="is-vcentered has-text-centered">
-          <img src="./static/images/math_coro1.png"
-               alt="Corollary Figure"
-               style="max-width: 70%; margin: 0 auto;">
-        </div>
-        <p class="content has-text-justified">
-          <strong>Corollary 1.</strong> Once functional-level improvement is established by obtaining an optimal weight (Prop. 4.1), 
-          stability ensures this advantage propagates along the trajectory (Prop. 4.2), 
-          making convex score composition provably <em>superior</em> to relying on individual scores.
-        </p>
+        <section class="theorem-excerpt" aria-labelledby="corollary">
+          <h3 class="title is-4" id="corollary">Corollary: Tighter Terminal-state Bound</h3>
+          <div class="theorem-excerpt__plate" tabindex="0" role="region" aria-labelledby="corollary">
+            <img src="./static/images/math_coro1.png"
+                 alt="Corollary Figure">
+          </div>
+          <p class="content has-text-justified">
+            <strong>Corollary 1.</strong> Once functional-level improvement is established by obtaining an optimal weight (Prop. 4.1),
+            stability ensures this advantage propagates along the trajectory (Prop. 4.2),
+            making convex score composition provably <em>superior</em> to relying on individual scores.
+          </p>
+        </section>
 
       </div>
     </div>
@@ -360,7 +348,7 @@
 
 
 <!-- Method. -->
-<section class="section">  
+<section class="section project-section project-section--method">
   <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-full-width">
@@ -368,10 +356,9 @@
 
         <!-- Overview. -->
         <h3 class="title is-4">Overview</h3>
-        <div class="is-vcentered">
+        <div class="research-media">
           <img src="./static/images/pipeline.png"
-                alt="Overview of TactAR and RDP"
-                style="max-width: 99%; margin: 0 auto;">
+                alt="Overview of TactAR and RDP">
         </div>
         <div class="content has-text-justified">
           <p>
@@ -387,7 +374,7 @@
 </section>
 
 <!-- Experiments. -->
-<section class="section">  
+<section class="section project-section project-section--experiments">
   <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-full-width">
@@ -412,130 +399,130 @@
           </p>
         </div> 
         <div class="columns is-centered">
-          <div class="column is-fullwidth"> <div class="table-container">
-              <p class="has-text-centered">
+          <div class="column is-fullwidth"> <div class="result-table result-table--benchmarks">
+              <p class="result-table__caption" id="benchmarks-caption">
                 <strong>TABLE I: Experiment results on Robomimic and PushT.</strong><br>
                 The table shows the success rate ↑. Our GPC yields a noticeable average improvement compared with the base policies.
               </p>
+              <div class="result-table__scroll" tabindex="0" role="region" aria-labelledby="benchmarks-caption">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th rowspan="2" style="white-space: nowrap;">Method</th>
+                      <th rowspan="2" style="white-space: nowrap;">Generative Mode</th>
+                      <th rowspan="2" style="white-space: nowrap;">Model Type</th>
+                      <th colspan="3" class="has-text-centered">Robomimic</th>
+                      <th class="has-text-centered">PushT</th>
+                      <th class="has-text-centered">Average</th>
+                    </tr>
+                    <tr>
+                      <th class="has-text-centered">Can</th>
+                      <th class="has-text-centered">Lift</th>
+                      <th class="has-text-centered">Square</th>
+                      <th class="has-text-centered">PushT</th>
+                      <th class="has-text-centered">Avg.</th>
+                    </tr>
+                  </thead>
 
-              <table class="table is-fullwidth is-bordered is-striped is-hoverable is-narrow">
-                <thead>
-                  <tr>
-                    <th style="white-space: nowrap;">Method</th>
-                    <th style="white-space: nowrap;">Generative Mode</th>
-                    <th style="white-space: nowrap;">Model Type</th>
-                    <th colspan="3" class="has-text-centered">Robomimic</th>
-                    <th class="has-text-centered">PushT</th>
-                    <th class="has-text-centered">Average</th>
-                  </tr>
-                  <tr>
-                    <th></th><th></th><th></th>
-                    <th class="has-text-centered">Can</th>
-                    <th class="has-text-centered">Lift</th>
-                    <th class="has-text-centered">Square</th>
-                    <th class="has-text-centered">PushT</th>
-                    <th class="has-text-centered">Avg.</th>
-                  </tr>
-                </thead>
+                  <tbody>
+                    <tr class="result-table__group">
+                      <td colspan="8"><em>Base Policies</em></td>
+                    </tr>
+                    <tr>
+                      <td>Diffusion Policy (DP)</td><td>Diffusion</td><td>VA</td>
+                      <td class="has-text-centered">34.50</td>
+                      <td class="has-text-centered">98.50</td>
+                      <td class="has-text-centered">2.00</td>
+                      <td class="has-text-centered">21.75</td>
+                      <td class="has-text-centered">39.19</td>
+                    </tr>
+                    <tr>
+                      <td>Mamba Policy (MP)</td><td>Diffusion</td><td>VA</td>
+                      <td class="has-text-centered">5.00</td>
+                      <td class="has-text-centered">98.50</td>
+                      <td class="has-text-centered">3.00</td>
+                      <td class="has-text-centered">12.06</td>
+                      <td class="has-text-centered">29.64</td>
+                    </tr>
+                    <tr>
+                      <td>Flow Policy (FP)</td><td style="white-space: nowrap;">Flow Matching</td><td>VA</td>
+                      <td class="has-text-centered">95.00</td>
+                      <td class="has-text-centered">13.00</td>
+                      <td class="has-text-centered">77.50</td>
+                      <td class="has-text-centered">54.25</td>
+                      <td class="has-text-centered">59.94</td>
+                    </tr>
+                    <tr>
+                      <td>Florence Policy-D</td><td>Diffusion</td><td>VLA</td>
+                      <td class="has-text-centered">61.50</td>
+                      <td class="has-text-centered">97.00</td>
+                      <td class="has-text-centered">46.50</td>
+                      <td class="has-text-centered">40.00</td>
+                      <td class="has-text-centered">61.25</td>
+                    </tr>
+                    <tr>
+                      <td>Florence Policy-F</td><td style="white-space: nowrap;">Flow Matching</td><td>VLA</td>
+                      <td class="has-text-centered">89.00</td>
+                      <td class="has-text-centered">98.50</td>
+                      <td class="has-text-centered">88.50</td>
+                      <td class="has-text-centered">39.38</td>
+                      <td class="has-text-centered">78.84</td>
+                    </tr>
+                    <tr>
+                      <td>π0</td><td style="white-space: nowrap;">Flow Matching</td><td>VLA</td>
+                      <td class="has-text-centered">96.50</td>
+                      <td class="has-text-centered">99.00</td>
+                      <td class="has-text-centered">92.50</td>
+                      <td class="has-text-centered">57.69</td>
+                      <td class="has-text-centered">86.42</td>
+                    </tr>
 
-                <tbody>
-                  <tr class="has-text-centered has-background-light">
-                    <td colspan="8"><em>Base Policies</em></td>
-                  </tr>
-                  <tr>
-                    <td>Diffusion Policy (DP)</td><td>Diffusion</td><td>VA</td>
-                    <td class="has-text-centered">34.50</td>
-                    <td class="has-text-centered">98.50</td>
-                    <td class="has-text-centered">2.00</td>
-                    <td class="has-text-centered">21.75</td>
-                    <td class="has-text-centered">39.19</td>
-                  </tr>
-                  <tr>
-                    <td>Mamba Policy (MP)</td><td>Diffusion</td><td>VA</td>
-                    <td class="has-text-centered">5.00</td>
-                    <td class="has-text-centered">98.50</td>
-                    <td class="has-text-centered">3.00</td>
-                    <td class="has-text-centered">12.06</td>
-                    <td class="has-text-centered">29.64</td>
-                  </tr>
-                  <tr>
-                    <td>Flow Policy (FP)</td><td style="white-space: nowrap;">Flow Matching</td><td>VA</td>
-                    <td class="has-text-centered">95.00</td>
-                    <td class="has-text-centered">13.00</td>
-                    <td class="has-text-centered">77.50</td>
-                    <td class="has-text-centered">54.25</td>
-                    <td class="has-text-centered">59.94</td>
-                  </tr>
-                  <tr>
-                    <td>Florence Policy-D</td><td>Diffusion</td><td>VLA</td>
-                    <td class="has-text-centered">61.50</td>
-                    <td class="has-text-centered">97.00</td>
-                    <td class="has-text-centered">46.50</td>
-                    <td class="has-text-centered">40.00</td>
-                    <td class="has-text-centered">61.25</td>
-                  </tr>
-                  <tr>
-                    <td>Florence Policy-F</td><td style="white-space: nowrap;">Flow Matching</td><td>VLA</td>
-                    <td class="has-text-centered">89.00</td>
-                    <td class="has-text-centered">98.50</td>
-                    <td class="has-text-centered">88.50</td>
-                    <td class="has-text-centered">39.38</td>
-                    <td class="has-text-centered">78.84</td>
-                  </tr>
-                  <tr>
-                    <td>π0</td><td style="white-space: nowrap;">Flow Matching</td><td>VLA</td>
-                    <td class="has-text-centered">96.50</td>
-                    <td class="has-text-centered">99.00</td>
-                    <td class="has-text-centered">92.50</td>
-                    <td class="has-text-centered">57.69</td>
-                    <td class="has-text-centered">86.42</td>
-                  </tr>
-
-                  <tr class="has-text-centered has-background-light">
-                    <td colspan="8"><em>Composed Policies via Convex Score Combination</em></td>
-                  </tr>
-                  <tr>
-                    <td>DP + MP</td><td>Diffusion</td><td>VA &amp; VA</td>
-                    <td class="has-text-centered">34.50</td>
-                    <td class="has-text-centered">99.50</td>
-                    <td class="has-text-centered">8.00</td>
-                    <td class="has-text-centered">23.63</td>
-                    <td class="has-text-centered">41.41 <small><b style="color:#e67e22">(+2.22%)</b></small></td>
-                  </tr>
-                  <tr>
-                    <td style="white-space: nowrap;">Florence-Policy-D + DP</td><td>Diffusion</td><td>VLA &amp; VA</td>
-                    <td class="has-text-centered">62.50</td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>100.00</b></td>
-                    <td class="has-text-centered">61.50</td>
-                    <td class="has-text-centered">43.06</td>
-                    <td class="has-text-centered">66.76 <small><b style="color:#e67e22">(+5.51%)</b></small></td>
-                  </tr>
-                  <tr>
-                    <td style="white-space: nowrap;">Florence-Policy-D + MP</td><td>Diffusion</td><td>VLA &amp; VA</td>
-                    <td class="has-text-centered">63.00</td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>100.00</b></td>
-                    <td class="has-text-centered">54.50</td>
-                    <td class="has-text-centered">40.88</td>
-                    <td class="has-text-centered">64.60 <small><b style="color:#e67e22">(+3.35%)</b></small></td>
-                  </tr>
-                  <tr>
-                    <td style="white-space: nowrap;">Florence-Policy-F + FP</td><td style="white-space: nowrap;">Flow Matching</td><td>VLA &amp; VA</td>
-                    <td class="has-text-centered">98.50</td>
-                    <td class="has-text-centered">98.50</td>
-                    <td class="has-text-centered">92.50</td>
-                    <td class="has-text-centered">56.06</td>
-                    <td class="has-text-centered">86.39 <small><b style="color:#e67e22">(+7.55%)</b></small></td>
-                  </tr>
-                  <tr>
-                    <td>π0 + FP</td><td style="white-space: nowrap;">Flow Matching</td><td>VLA &amp; VA</td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>99.50</b></td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>100.00</b></td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>94.00</b></td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>62.25</b></td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>88.94</b> <small><b style="color:#e67e22">(+2.52%)</b></small></td>
-                  </tr>
-                </tbody>
-              </table>
+                    <tr class="result-table__group">
+                      <td colspan="8"><em>Composed Policies via Convex Score Combination</em></td>
+                    </tr>
+                    <tr>
+                      <td>DP + MP</td><td>Diffusion</td><td>VA &amp; VA</td>
+                      <td class="has-text-centered">34.50</td>
+                      <td class="has-text-centered">99.50</td>
+                      <td class="has-text-centered">8.00</td>
+                      <td class="has-text-centered">23.63</td>
+                      <td class="has-text-centered">41.41 <small><b class="result-table__delta">(+2.22%)</b></small></td>
+                    </tr>
+                    <tr>
+                      <td style="white-space: nowrap;">Florence-Policy-D + DP</td><td>Diffusion</td><td>VLA &amp; VA</td>
+                      <td class="has-text-centered">62.50</td>
+                      <td class="has-text-centered result-table__best"><b>100.00</b></td>
+                      <td class="has-text-centered">61.50</td>
+                      <td class="has-text-centered">43.06</td>
+                      <td class="has-text-centered">66.76 <small><b class="result-table__delta">(+5.51%)</b></small></td>
+                    </tr>
+                    <tr>
+                      <td style="white-space: nowrap;">Florence-Policy-D + MP</td><td>Diffusion</td><td>VLA &amp; VA</td>
+                      <td class="has-text-centered">63.00</td>
+                      <td class="has-text-centered result-table__best"><b>100.00</b></td>
+                      <td class="has-text-centered">54.50</td>
+                      <td class="has-text-centered">40.88</td>
+                      <td class="has-text-centered">64.60 <small><b class="result-table__delta">(+3.35%)</b></small></td>
+                    </tr>
+                    <tr>
+                      <td style="white-space: nowrap;">Florence-Policy-F + FP</td><td style="white-space: nowrap;">Flow Matching</td><td>VLA &amp; VA</td>
+                      <td class="has-text-centered">98.50</td>
+                      <td class="has-text-centered">98.50</td>
+                      <td class="has-text-centered">92.50</td>
+                      <td class="has-text-centered">56.06</td>
+                      <td class="has-text-centered">86.39 <small><b class="result-table__delta">(+7.55%)</b></small></td>
+                    </tr>
+                    <tr>
+                      <td>π0 + FP</td><td style="white-space: nowrap;">Flow Matching</td><td>VLA &amp; VA</td>
+                      <td class="has-text-centered result-table__best"><b>99.50</b></td>
+                      <td class="has-text-centered result-table__best"><b>100.00</b></td>
+                      <td class="has-text-centered result-table__best"><b>94.00</b></td>
+                      <td class="has-text-centered result-table__best"><b>62.25</b></td>
+                      <td class="has-text-centered result-table__best"><b>88.94</b> <small><b class="result-table__delta">(+2.52%)</b></small></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
           </div>
         </div>
@@ -557,101 +544,102 @@
         <div class="container is-max-desktop">
           <div class="columns is-centered">
             <div class="column is-full-width">
-              <div class="table-container" style="overflow-x:auto;">
+              <div class="result-table result-table--robotwin">
                 
                 <!-- Caption -->
-                <p class="has-text-centered">
+                <p class="result-table__caption" id="robotwin-caption">
                   <strong>Table II: Experiment results on RoboTwin with 6 diverse bimanual manipulation tasks.</strong><br>
                   GPC achieves an obvious increase with up to 7% improvement on the success rate.
                 </p>
+                <div class="result-table__scroll" tabindex="0" role="region" aria-labelledby="robotwin-caption">
+                  <table class="table">
+                    <thead>
+                      <tr>
+                        <th>Method</th>
+                        <th>Model&nbsp;<wbr>Type</th>
+                        <th class="has-text-centered">Hanging&nbsp;<wbr>Mug</th>
+                        <th class="has-text-centered">Open&nbsp;<wbr>Laptop</th>
+                        <th class="has-text-centered">Place&nbsp;<wbr>Burger&nbsp;<wbr>Fries</th>
+                        <th class="has-text-centered">Put&nbsp;<wbr>Object&nbsp;<wbr>Cabinet</th>
+                        <th class="has-text-centered">Stack&nbsp;<wbr>Bowls&nbsp;<wbr>Three</th>
+                        <th class="has-text-centered">Turn&nbsp;<wbr>Switch</th>
+                        <th class="has-text-centered">Average</th>
+                      </tr>
+                    </thead>
       
-                <table class="table is-bordered is-striped is-hoverable is-narrow">
-                  <thead>
-                    <tr>
-                      <th>Method</th>
-                      <th>Model&nbsp;Type</th>
-                      <th class="has-text-centered">Hanging&nbsp;Mug</th>
-                      <th class="has-text-centered">Open&nbsp;Laptop</th>
-                      <th class="has-text-centered">Place&nbsp;Burger&nbsp;Fries</th>
-                      <th class="has-text-centered">Put&nbsp;Object&nbsp;Cabinet</th>
-                      <th class="has-text-centered">Stack&nbsp;Bowls&nbsp;Three</th>
-                      <th class="has-text-centered">Turn&nbsp;Switch</th>
-                      <th class="has-text-centered">Average</th>
-                    </tr>
-                  </thead>
+                    <tbody>
+                      <!-- Base Policies -->
+                      <tr class="result-table__group">
+                        <td colspan="9" class="has-text-centered"><em>Base Policies</em></td>
+                      </tr>
+                      <tr>
+                        <td>DP<sub>img</sub></td><td>VA</td>
+                        <td class="has-text-centered">0.10</td>
+                        <td class="has-text-centered">0.74</td>
+                        <td class="has-text-centered">0.49</td>
+                        <td class="has-text-centered">0.56</td>
+                        <td class="has-text-centered">0.52</td>
+                        <td class="has-text-centered">0.38</td>
+                        <td class="has-text-centered">0.46</td>
+                      </tr>
+                      <tr>
+                        <td>DP<sub>pcd</sub></td><td>VA</td>
+                        <td class="has-text-centered">0.21</td>
+                        <td class="has-text-centered">0.93</td>
+                        <td class="has-text-centered">0.72</td>
+                        <td class="has-text-centered">0.71</td>
+                        <td class="has-text-centered">0.64</td>
+                        <td class="has-text-centered">0.71</td>
+                        <td class="has-text-centered">0.65</td>
+                      </tr>
+                      <tr>
+                        <td>RDT</td><td>VLA</td>
+                        <td class="has-text-centered">0.13</td>
+                        <td class="has-text-centered">0.69</td>
+                        <td class="has-text-centered">0.46</td>
+                        <td class="has-text-centered">0.32</td>
+                        <td class="has-text-centered">0.47</td>
+                        <td class="has-text-centered">0.30</td>
+                        <td class="has-text-centered">0.40</td>
+                      </tr>
       
-                  <tbody>
-                    <!-- Base Policies -->
-                    <tr class="has-background-light">
-                      <td colspan="9" class="has-text-centered"><em>Base Policies</em></td>
-                    </tr>
-                    <tr>
-                      <td>DP<sub>img</sub></td><td>VA</td>
-                      <td class="has-text-centered">0.10</td>
-                      <td class="has-text-centered">0.74</td>
-                      <td class="has-text-centered">0.49</td>
-                      <td class="has-text-centered">0.56</td>
-                      <td class="has-text-centered">0.52</td>
-                      <td class="has-text-centered">0.38</td>
-                      <td class="has-text-centered">0.46</td>
-                    </tr>
-                    <tr>
-                      <td>DP<sub>pcd</sub></td><td>VA</td>
-                      <td class="has-text-centered">0.21</td>
-                      <td class="has-text-centered">0.93</td>
-                      <td class="has-text-centered">0.72</td>
-                      <td class="has-text-centered">0.71</td>
-                      <td class="has-text-centered">0.64</td>
-                      <td class="has-text-centered">0.71</td>
-                      <td class="has-text-centered">0.65</td>
-                    </tr>
-                    <tr>
-                      <td>RDT</td><td>VLA</td>
-                      <td class="has-text-centered">0.13</td>
-                      <td class="has-text-centered">0.69</td>
-                      <td class="has-text-centered">0.46</td>
-                      <td class="has-text-centered">0.32</td>
-                      <td class="has-text-centered">0.47</td>
-                      <td class="has-text-centered">0.30</td>
-                      <td class="has-text-centered">0.40</td>
-                    </tr>
-      
-                    <!-- Composed Policies -->
-                    <tr class="has-background-light">
-                      <td colspan="9" class="has-text-centered"><em>Composed Policies via Convex Score Combination</em></td>
-                    </tr>
-                    <tr>
-                      <td>DP<sub>img</sub> + DP<sub>pcd</sub></td><td>VA &amp; VA</td>
-                      <td class="has-text-centered">0.23</td>
-                      <td class="has-text-centered">0.93</td>
-                      <td class="has-text-centered">0.78</td>
-                      <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.82</b></td>
-                      <td class="has-text-centered">0.71</td>
-                      <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.71</b></td>
-                      <td class="has-text-centered">0.70 <small><b style="color:#e67e22">(+5%)</b></small></td>
-                    </tr>
-                    <tr>
-                      <td>RDT + DP<sub>img</sub></td><td>VLA &amp; VA</td>
-                      <td class="has-text-centered">0.18</td>
-                      <td class="has-text-centered">0.80</td>
-                      <td class="has-text-centered">0.57</td>
-                      <td class="has-text-centered">0.59</td>
-                      <td class="has-text-centered">0.66</td>
-                      <td class="has-text-centered">0.38</td>
-                      <td class="has-text-centered">0.53 <small><b style="color:#e67e22">(+7%)</b></small></td>
-                    </tr>
-                    <tr>
-                      <td>RDT + DP<sub>pcd</sub></td><td>VLA &amp; VA</td>
-                      <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.36</b></td>
-                      <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.94</b></td>
-                      <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.83</b></td>
-                      <td class="has-text-centered">0.78</td>
-                      <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.73</b></td>
-                      <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.71</b></td>
-                      <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.72</b> <small><b style="color:#e67e22">(+7%)</b></small></td>
-                    </tr>
-                  </tbody>
-                </table>
+                      <!-- Composed Policies -->
+                      <tr class="result-table__group">
+                        <td colspan="9" class="has-text-centered"><em>Composed Policies via Convex Score Combination</em></td>
+                      </tr>
+                      <tr>
+                        <td>DP<sub>img</sub> + DP<sub>pcd</sub></td><td>VA &amp; VA</td>
+                        <td class="has-text-centered">0.23</td>
+                        <td class="has-text-centered">0.93</td>
+                        <td class="has-text-centered">0.78</td>
+                        <td class="has-text-centered result-table__best"><b>0.82</b></td>
+                        <td class="has-text-centered">0.71</td>
+                        <td class="has-text-centered result-table__best"><b>0.71</b></td>
+                        <td class="has-text-centered">0.70 <small><b class="result-table__delta">(+5%)</b></small></td>
+                      </tr>
+                      <tr>
+                        <td>RDT + DP<sub>img</sub></td><td>VLA &amp; VA</td>
+                        <td class="has-text-centered">0.18</td>
+                        <td class="has-text-centered">0.80</td>
+                        <td class="has-text-centered">0.57</td>
+                        <td class="has-text-centered">0.59</td>
+                        <td class="has-text-centered">0.66</td>
+                        <td class="has-text-centered">0.38</td>
+                        <td class="has-text-centered">0.53 <small><b class="result-table__delta">(+7%)</b></small></td>
+                      </tr>
+                      <tr>
+                        <td>RDT + DP<sub>pcd</sub></td><td>VLA &amp; VA</td>
+                        <td class="has-text-centered result-table__best"><b>0.36</b></td>
+                        <td class="has-text-centered result-table__best"><b>0.94</b></td>
+                        <td class="has-text-centered result-table__best"><b>0.83</b></td>
+                        <td class="has-text-centered">0.78</td>
+                        <td class="has-text-centered result-table__best"><b>0.73</b></td>
+                        <td class="has-text-centered result-table__best"><b>0.71</b></td>
+                        <td class="has-text-centered result-table__best"><b>0.72</b> <small><b class="result-table__delta">(+7%)</b></small></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
       
               </div>
             </div>
@@ -674,7 +662,7 @@
           </p>
         </div> 
         <h4 class="title is-5" id="peeling experiments">Task: Clean Table (1x)</h4>
-        <div class="columns is-centered">
+        <div class="columns is-centered video-grid">
           <div class="column is-4">
             <div class="content">
               <h4 class="title is-5">DP fails ❌</h4>
@@ -705,7 +693,7 @@
         </div>
 
         <h4 class="title is-5" id="peeling experiments">Task: Place Bottles (1x)</h4>
-        <div class="columns is-centered">
+        <div class="columns is-centered video-grid">
           <div class="column is-4">
             <div class="content">
               <h4 class="title is-5">DP fails ❌</h4>
@@ -736,7 +724,7 @@
         </div>
 
         <h4 class="title is-5" id="peeling experiments">Task: Hang Mug (1x)</h4>
-        <div class="columns is-centered">
+        <div class="columns is-centered video-grid">
           <div class="column is-4">
             <div class="content">
               <h4 class="title is-5">DP succeeds ✅</h4>
@@ -767,7 +755,7 @@
         </div>
 
         <h4 class="title is-5" id="peeling experiments">Task: Punch Holes (1x)</h4>
-        <div class="columns is-centered">
+        <div class="columns is-centered video-grid">
           <div class="column is-4">
             <div class="content">
               <h4 class="title is-5">DP fails ❌</h4>
@@ -812,7 +800,7 @@
           </p>
         </div> 
         <h4 class="title is-5" id="peeling experiments">Task: Place Burger Fries (1x)</h4>
-        <div class="columns is-centered">
+        <div class="columns is-centered video-grid">
           <div class="column is-4">
             <div class="content">
               <h4 class="title is-5">DP succeeds ✅</h4>
@@ -841,7 +829,7 @@
             </div>
           </div>
         </div>
-        <div class="columns is-centered">
+        <div class="columns is-centered video-grid">
           <div class="column is-4">
             <div class="content">
               <h4 class="title is-5">GPC (DP+DP3) succeeds ✅</h4>
@@ -871,7 +859,7 @@
           </div>
         </div>
         <h4 class="title is-5" id="peeling experiments">Task: Put Object Cabinet (1x)</h4>
-        <div class="columns is-centered">
+        <div class="columns is-centered video-grid">
           <div class="column is-4">
             <div class="content">
               <h4 class="title is-5">DP fails ❌</h4>
@@ -900,7 +888,7 @@
             </div>
           </div>
         </div>
-        <div class="columns is-centered">
+        <div class="columns is-centered video-grid">
           <div class="column is-4">
             <div class="content">
               <h4 class="title is-5">GPC (DP+DP3) succeeds ✅</h4>
@@ -942,159 +930,160 @@
 
         <div class="columns is-centered">
           <div class="column is-full-width">
-            <div class="table-container">
+            <div class="result-table result-table--weights">
         
               <!-- Caption -->
-              <p class="has-text-centered">
+              <p class="result-table__caption" id="weights-caption">
                 <strong>Table III: Experiment results of our method under different composition configurations.</strong><br>
                 These results highlight GPC's versatility and the importance of weight tuning across policies.
               </p>
+              <div class="result-table__scroll" tabindex="0" role="region" aria-labelledby="weights-caption">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th rowspan="2">Scenario</th>
+                      <th rowspan="2">Task</th>
+                      <th rowspan="2">DP<sub>img</sub></th>
+                      <th rowspan="2">DP<sub>pcd</sub></th>
+                      <th colspan="9" class="has-text-centered">Weight Scheduling in&nbsp;<wbr>GPC&nbsp;<wbr>(weight&nbsp;<wbr>of&nbsp;<wbr>DP<sub>img</sub>)</th>
+                      <th rowspan="2">Δ</th>
+                    </tr>
+                    <tr>
+                      <th class="has-text-centered">0.1*</th>
+                      <th class="has-text-centered">0.2</th>
+                      <th class="has-text-centered">0.3</th>
+                      <th class="has-text-centered">0.4</th>
+                      <th class="has-text-centered">0.5</th>
+                      <th class="has-text-centered">0.6</th>
+                      <th class="has-text-centered">0.7</th>
+                      <th class="has-text-centered">0.8</th>
+                      <th class="has-text-centered">0.9</th>
+                    </tr>
+                  </thead>
         
-              <table class="table is-fullwidth is-bordered is-striped is-hoverable is-narrow">
-                <thead>
-                  <tr>
-                    <th rowspan="2">Scenario</th>
-                    <th rowspan="2">Task</th>
-                    <th rowspan="2">DP<sub>img</sub></th>
-                    <th rowspan="2">DP<sub>pcd</sub></th>
-                    <th colspan="9" class="has-text-centered">Weight Scheduling in&nbsp;GPC&nbsp;(weight&nbsp;of&nbsp;DP<sub>img</sub>)</th>
-                    <th rowspan="2">Δ</th>
-                  </tr>
-                  <tr>
-                    <th class="has-text-centered">0.1*</th>
-                    <th class="has-text-centered">0.2</th>
-                    <th class="has-text-centered">0.3</th>
-                    <th class="has-text-centered">0.4</th>
-                    <th class="has-text-centered">0.5</th>
-                    <th class="has-text-centered">0.6</th>
-                    <th class="has-text-centered">0.7</th>
-                    <th class="has-text-centered">0.8</th>
-                    <th class="has-text-centered">0.9</th>
-                  </tr>
-                </thead>
+                  <tbody>
+                    <!-- Group 1: Both Policies Perform Well -->
+                    <tr>
+                      <td rowspan="3"><em>Both&nbsp;<wbr>Policies<br>Perform&nbsp;<wbr>Well</em></td>
+                      <td>Empty&nbsp;<wbr>Cup&nbsp;<wbr>Place</td>
+                      <td class="has-text-centered">0.42</td>
+                      <td class="has-text-centered">0.62</td>
+                      <td class="has-text-centered">0.70</td>
+                      <td class="has-text-centered result-table__best"><b>0.86</b></td>
+                      <td class="has-text-centered result-table__near">0.84</td>
+                      <td class="has-text-centered result-table__best"><b>0.86</b></td>
+                      <td class="has-text-centered result-table__near">0.84</td>
+                      <td class="has-text-centered">0.84</td>
+                      <td class="has-text-centered">0.76</td>
+                      <td class="has-text-centered">0.68</td>
+                      <td class="has-text-centered">0.61</td>
+                      <td class="has-text-centered"><b class="result-table__delta">+24%</b></td>
+                    </tr>
+                    <tr>
+                      <td>Dual&nbsp;<wbr>Bottles&nbsp;<wbr>Pick&nbsp;<wbr>(Hard)</td>
+                      <td class="has-text-centered">0.49</td>
+                      <td class="has-text-centered">0.64</td>
+                      <td class="has-text-centered result-table__near">0.69</td>
+                      <td class="has-text-centered">0.63</td>
+                      <td class="has-text-centered result-table__best"><b>0.71</b></td>
+                      <td class="has-text-centered">0.66</td>
+                      <td class="has-text-centered">0.64</td>
+                      <td class="has-text-centered">0.65</td>
+                      <td class="has-text-centered">0.63</td>
+                      <td class="has-text-centered">0.56</td>
+                      <td class="has-text-centered">0.58</td>
+                      <td class="has-text-centered"><b class="result-table__delta">+7%</b></td>
+                    </tr>
+                    <tr>
+                      <td>Shoe&nbsp;<wbr>Place</td>
+                      <td class="has-text-centered">0.37</td>
+                      <td class="has-text-centered">0.36</td>
+                      <td class="has-text-centered">0.47</td>
+                      <td class="has-text-centered">0.52</td>
+                      <td class="has-text-centered">0.56</td>
+                      <td class="has-text-centered result-table__near">0.59</td>
+                      <td class="has-text-centered result-table__best"><b>0.60</b></td>
+                      <td class="has-text-centered result-table__near">0.59</td>
+                      <td class="has-text-centered result-table__near">0.59</td>
+                      <td class="has-text-centered">0.53</td>
+                      <td class="has-text-centered">0.41</td>
+                      <td class="has-text-centered"><b class="result-table__delta">+23%</b></td>
+                    </tr>
         
-                <tbody>
-                  <!-- Group 1: Both Policies Perform Well -->
-                  <tr>
-                    <td rowspan="3"><em>Both&nbsp;Policies<br>Perform&nbsp;Well</em></td>
-                    <td>Empty&nbsp;Cup&nbsp;Place</td>
-                    <td class="has-text-centered">0.42</td>
-                    <td class="has-text-centered">0.62</td>
-                    <td class="has-text-centered">0.70</td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.86</b></td>
-                    <td class="has-text-centered" style="background-color:#fff0cc">0.84</td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.86</b></td>
-                    <td class="has-text-centered" style="background-color:#fff0cc">0.84</td>
-                    <td class="has-text-centered">0.84</td>
-                    <td class="has-text-centered">0.76</td>
-                    <td class="has-text-centered">0.68</td>
-                    <td class="has-text-centered">0.61</td>
-                    <td class="has-text-centered"><b style="color:#e67e22">+24%</b></td>
-                  </tr>
-                  <tr>
-                    <td>Dual&nbsp;Bottles&nbsp;Pick&nbsp;(Hard)</td>
-                    <td class="has-text-centered">0.49</td>
-                    <td class="has-text-centered">0.64</td>
-                    <td class="has-text-centered" style="background-color:#fff0cc">0.69</td>
-                    <td class="has-text-centered">0.63</td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.71</b></td>
-                    <td class="has-text-centered">0.66</td>
-                    <td class="has-text-centered">0.64</td>
-                    <td class="has-text-centered">0.65</td>
-                    <td class="has-text-centered">0.63</td>
-                    <td class="has-text-centered">0.56</td>
-                    <td class="has-text-centered">0.58</td>
-                    <td class="has-text-centered"><b style="color:#e67e22">+7%</b></td>
-                  </tr>
-                  <tr>
-                    <td>Shoe&nbsp;Place</td>
-                    <td class="has-text-centered">0.37</td>
-                    <td class="has-text-centered">0.36</td>
-                    <td class="has-text-centered">0.47</td>
-                    <td class="has-text-centered">0.52</td>
-                    <td class="has-text-centered">0.56</td>
-                    <td class="has-text-centered" style="background-color:#fff0cc">0.59</td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.60</b></td>
-                    <td class="has-text-centered" style="background-color:#fff0cc">0.59</td>
-                    <td class="has-text-centered" style="background-color:#fff0cc">0.59</td>
-                    <td class="has-text-centered">0.53</td>
-                    <td class="has-text-centered">0.41</td>
-                    <td class="has-text-centered"><b style="color:#e67e22">+23%</b></td>
-                  </tr>
+                    <!-- Group 2: Both Policies Perform Bad -->
+                    <tr>
+                      <td rowspan="2"><em>Both&nbsp;<wbr>Policies<br>Perform&nbsp;<wbr>Bad</em></td>
+                      <td>Dual&nbsp;<wbr>Shoes&nbsp;<wbr>Place</td>
+                      <td class="has-text-centered">0.08</td>
+                      <td class="has-text-centered result-table__best"><b>0.23</b></td>
+                      <td class="has-text-centered">0.19</td>
+                      <td class="has-text-centered">0.17</td>
+                      <td class="has-text-centered">0.19</td>
+                      <td class="has-text-centered result-table__near">0.20</td>
+                      <td class="has-text-centered result-table__near">0.20</td>
+                      <td class="has-text-centered">0.17</td>
+                      <td class="has-text-centered">0.16</td>
+                      <td class="has-text-centered">0.14</td>
+                      <td class="has-text-centered">0.09</td>
+                      <td class="has-text-centered"><b class="result-table__delta">+0%</b></td>
+                    </tr>
+                    <tr>
+                      <td>Pick&nbsp;<wbr>Apple&nbsp;<wbr>Messy</td>
+                      <td class="has-text-centered">0.05</td>
+                      <td class="has-text-centered result-table__best"><b>0.26</b></td>
+                      <td class="has-text-centered result-table__near">0.25</td>
+                      <td class="has-text-centered">0.17</td>
+                      <td class="has-text-centered">0.21</td>
+                      <td class="has-text-centered">0.15</td>
+                      <td class="has-text-centered">0.13</td>
+                      <td class="has-text-centered">0.08</td>
+                      <td class="has-text-centered">0.08</td>
+                      <td class="has-text-centered">0.06</td>
+                      <td class="has-text-centered">0.08</td>
+                      <td class="has-text-centered"><b class="result-table__delta">+0%</b></td>
+                    </tr>
         
-                  <!-- Group 2: Both Policies Perform Bad -->
-                  <tr>
-                    <td rowspan="2"><em>Both&nbsp;Policies<br>Perform&nbsp;Bad</em></td>
-                    <td>Dual&nbsp;Shoes&nbsp;Place</td>
-                    <td class="has-text-centered">0.08</td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.23</b></td>
-                    <td class="has-text-centered">0.19</td>
-                    <td class="has-text-centered">0.17</td>
-                    <td class="has-text-centered">0.19</td>
-                    <td class="has-text-centered" style="background-color:#fff0cc">0.20</td>
-                    <td class="has-text-centered" style="background-color:#fff0cc">0.20</td>
-                    <td class="has-text-centered">0.17</td>
-                    <td class="has-text-centered">0.16</td>
-                    <td class="has-text-centered">0.14</td>
-                    <td class="has-text-centered">0.09</td>
-                    <td class="has-text-centered"><b style="color:#e67e22">+0%</b></td>
-                  </tr>
-                  <tr>
-                    <td>Pick&nbsp;Apple&nbsp;Messy</td>
-                    <td class="has-text-centered">0.05</td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.26</b></td>
-                    <td class="has-text-centered" style="background-color:#fff0cc">0.25</td>
-                    <td class="has-text-centered">0.17</td>
-                    <td class="has-text-centered">0.21</td>
-                    <td class="has-text-centered">0.15</td>
-                    <td class="has-text-centered">0.13</td>
-                    <td class="has-text-centered">0.08</td>
-                    <td class="has-text-centered">0.08</td>
-                    <td class="has-text-centered">0.06</td>
-                    <td class="has-text-centered">0.08</td>
-                    <td class="has-text-centered"><b style="color:#e67e22">+0%</b></td>
-                  </tr>
+                    <!-- Group 3: Policy A > Policy B -->
+                    <tr>
+                      <td rowspan="1"><em>Policy&nbsp;<wbr>A &gt; Policy&nbsp;<wbr>B</em></td>
+                      <td>Dual&nbsp;<wbr>Bottles&nbsp;<wbr>Pick&nbsp;<wbr>(Easy)</td>
+                      <td class="has-text-centered">0.77</td>
+                      <td class="has-text-centered">0.36</td>
+                      <td class="has-text-centered">0.52</td>
+                      <td class="has-text-centered">0.64</td>
+                      <td class="has-text-centered">0.70</td>
+                      <td class="has-text-centered">0.75</td>
+                      <td class="has-text-centered result-table__near">0.82</td>
+                      <td class="has-text-centered">0.81</td>
+                      <td class="has-text-centered">0.80</td>
+                      <td class="has-text-centered result-table__best"><b>0.85</b></td>
+                      <td class="has-text-centered">0.80</td>
+                      <td class="has-text-centered"><b class="result-table__delta">+8%</b></td>
+                    </tr>
         
-                  <!-- Group 3: Policy A > Policy B -->
-                  <tr>
-                    <td rowspan="1"><em>Policy&nbsp;A &gt; Policy&nbsp;B</em></td>
-                    <td>Dual&nbsp;Bottles&nbsp;Pick&nbsp;(Easy)</td>
-                    <td class="has-text-centered">0.77</td>
-                    <td class="has-text-centered">0.36</td>
-                    <td class="has-text-centered">0.52</td>
-                    <td class="has-text-centered">0.64</td>
-                    <td class="has-text-centered">0.70</td>
-                    <td class="has-text-centered">0.75</td>
-                    <td class="has-text-centered" style="background-color:#fff0cc">0.82</td>
-                    <td class="has-text-centered">0.81</td>
-                    <td class="has-text-centered">0.80</td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.85</b></td>
-                    <td class="has-text-centered">0.80</td>
-                    <td class="has-text-centered"><b style="color:#e67e22">+8%</b></td>
-                  </tr>
-        
-                  <!-- Group 4: Policy A < Policy B -->
-                  <tr>
-                    <td rowspan="1"><em>Policy&nbsp;A &lt; Policy&nbsp;B</em></td>
-                    <td>Block&nbsp;Hammer&nbsp;Beat</td>
-                    <td class="has-text-centered">0.00</td>
-                    <td class="has-text-centered" style="background-color:#ffe0b2"><b>0.76</b></td>
-                    <td class="has-text-centered" style="background-color:#fff0cc">0.61</td>
-                    <td class="has-text-centered">0.30</td>
-                    <td class="has-text-centered">0.18</td>
-                    <td class="has-text-centered">0.15</td>
-                    <td class="has-text-centered">0.12</td>
-                    <td class="has-text-centered">0.07</td>
-                    <td class="has-text-centered">0.00</td>
-                    <td class="has-text-centered">0.00</td>
-                    <td class="has-text-centered">0.00</td>
-                    <td class="has-text-centered"><b style="color:#e67e22">+0%</b></td>
-                  </tr>
-                </tbody>
-              </table>
+                    <!-- Group 4: Policy A < Policy B -->
+                    <tr>
+                      <td rowspan="1"><em>Policy&nbsp;<wbr>A &lt; Policy&nbsp;<wbr>B</em></td>
+                      <td>Block&nbsp;<wbr>Hammer&nbsp;<wbr>Beat</td>
+                      <td class="has-text-centered">0.00</td>
+                      <td class="has-text-centered result-table__best"><b>0.76</b></td>
+                      <td class="has-text-centered result-table__near">0.61</td>
+                      <td class="has-text-centered">0.30</td>
+                      <td class="has-text-centered">0.18</td>
+                      <td class="has-text-centered">0.15</td>
+                      <td class="has-text-centered">0.12</td>
+                      <td class="has-text-centered">0.07</td>
+                      <td class="has-text-centered">0.00</td>
+                      <td class="has-text-centered">0.00</td>
+                      <td class="has-text-centered">0.00</td>
+                      <td class="has-text-centered"><b class="result-table__delta">+0%</b></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
         
               <!-- Footnote -->
-              <p class="is-size-7 mt-2">
+              <p class="result-table__note">
                 <strong>*</strong> The number set {0.1, …, 0.9} denotes the weight of DP<sub>img</sub> (<em>w<sub>1</sub></em>), corresponding to the noise estimation of GPC as 
                 <code>ε̂<sub>M*</sub> = w₁·ε<sub>DP_img</sub> + w₂·ε<sub>DP_pcd</sub></code>.  
                 When w₁ = 0.0 or 1.0, GPC degenerates into DP<sub>pcd</sub> or DP<sub>img</sub>, respectively.
@@ -1152,10 +1141,9 @@
         <h3 class="title is-4">Analysis on GPC's Superiority via Visualization</h3>
 
 
-        <div class="is-vcentered">
+        <div class="research-media">
           <img src="./static/images/distribution_vis.png"
-                alt="Overview of TactAR and RDP"
-                style="max-width: 99%; margin: 0 auto;">
+                alt="Overview of TactAR and RDP">
         </div>
         <div class="content has-text-justified">
           <p>
@@ -1169,7 +1157,7 @@
 </section>
 
 <!-- TODO: BibTex -->
-<section class="section" id="BibTeX">
+<section class="section project-section project-section--bibtex" id="BibTeX">
   <div class="container is-max-desktop content">
     <h2 class="title">BibTeX</h2>
     <pre><code>@article{cao2025gpc,
@@ -1183,7 +1171,7 @@
 </section>
 
 
-<footer class="footer">
+<footer class="footer project-footer">
   <div class="container">
     <div class="columns is-centered">
       <div class="column is-8">
@@ -1204,6 +1192,13 @@
   </div>
 </footer>
 
+<script>
+  document.querySelectorAll('video[data-playback-rate]').forEach((video) => {
+    const rate = Number(video.dataset.playbackRate);
+    video.defaultPlaybackRate = rate;
+    video.playbackRate = rate;
+  });
+</script>
 </body>
 
 </html>

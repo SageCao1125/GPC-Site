@@ -1,0 +1,448 @@
+:root {
+  --ink: #20221f;
+  --muted: #545954;
+  --accent: #7d382e;
+  --line: #d8d9d3;
+  --paper: #fff;
+  --wash: #f5f5f2;
+  --display: 'Castoro', Georgia, serif;
+  --sans: 'Noto Sans', system-ui, sans-serif;
+  --page-gutter: clamp(1.15rem, 4.5vw, 4rem);
+  --measure: 72rem;
+}
+
+html,
+body {
+  height: auto;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+}
+
+a {
+  color: var(--accent);
+}
+
+a:focus-visible,
+.theorem-excerpt__plate:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.project-masthead__inner {
+  width: min(var(--measure), calc(100% - var(--page-gutter) - var(--page-gutter)));
+  margin-inline: auto;
+  padding-block: clamp(1.2rem, 4vw, 3.15rem) clamp(1.9rem, 4vw, 3rem);
+}
+
+.project-masthead__identity {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .6rem 2rem;
+  padding: .8rem 0;
+  border-top: 3px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+
+.project-masthead__name {
+  color: var(--ink);
+  font-size: .94rem;
+  font-weight: 700;
+  letter-spacing: -.015em;
+}
+
+.project-masthead__description {
+  color: var(--muted);
+  font-size: .8rem;
+  line-height: 1.4;
+}
+
+.project-masthead__feature {
+  display: grid;
+  grid-template-columns: minmax(0, .97fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 3.6vw, 3.1rem);
+  padding-block: clamp(2.35rem, 5vw, 4.6rem);
+}
+
+.publication-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.publication-title {
+  color: var(--ink);
+  font: 400 clamp(3.15rem, 6.1vw, 5.8rem)/.99 var(--display);
+  letter-spacing: -.047em;
+  text-wrap: balance;
+}
+
+.publication-subtitle {
+  display: block;
+  max-width: 37ch;
+  margin-top: .9rem;
+  color: var(--muted);
+  font: 400 clamp(1rem, 1.55vw, 1.24rem)/1.53 var(--sans);
+  letter-spacing: -.012em;
+  text-wrap: pretty;
+}
+
+.publication-conference {
+  order: -1;
+  margin-bottom: 1rem;
+  color: var(--accent);
+  font-size: .81rem;
+  font-weight: 700;
+  letter-spacing: .085em;
+}
+
+.project-masthead__video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--paper);
+  object-fit: contain;
+}
+
+.publication-details {
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line);
+}
+
+.publication-byline {
+  max-width: 67rem;
+  margin-bottom: .55rem;
+  line-height: 1.9;
+}
+
+.publication-byline .publication-authors {
+  display: contents;
+}
+
+.publication-byline .author-block {
+  margin-right: .35em;
+}
+
+.publication-details .publication-authors {
+  color: var(--ink);
+  font-family: var(--sans);
+}
+
+.publication-details .publication-authors a {
+  color: inherit !important;
+  font-weight: 550;
+  text-underline-offset: .18em;
+}
+
+.publication-details .publication-authors a:hover {
+  color: var(--accent) !important;
+}
+
+.publication-details .publication-affiliations,
+.publication-details .publication-credits {
+  margin-top: .2rem;
+  color: var(--muted);
+  font-size: .85rem;
+  line-height: 1.6;
+}
+
+.publication-details .publication-credits {
+  font-size: .79rem;
+}
+
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem 1.3rem;
+  margin-top: 1.4rem;
+}
+
+.publication-links .external-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  min-height: 1.8rem;
+  margin: 0;
+  padding-bottom: .2rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: .875rem;
+  font-weight: 650;
+}
+
+.publication-links .external-link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.publication-links .link-block:first-child .external-link {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.publication-links .icon {
+  width: 1rem;
+  height: 1rem;
+  font-size: .82rem;
+}
+
+.publication-icon--dark {
+  filter: brightness(.2);
+}
+
+.project-section.section {
+  padding: 0 var(--page-gutter);
+}
+
+.project-section > .container {
+  max-width: var(--measure) !important;
+  padding-block: clamp(2.25rem, 5vw, 4.4rem);
+  border-top: 1px solid var(--line);
+}
+
+.project-section > .container > .columns {
+  margin: 0;
+}
+
+.project-section > .container > .columns > .column {
+  min-width: 0;
+  padding: 0;
+}
+
+.project-section .title {
+  color: var(--ink);
+}
+
+.project-section h2.title {
+  margin-bottom: clamp(1.3rem, 3vw, 2.25rem);
+  font: 400 clamp(2.05rem, 3.75vw, 3.45rem)/1.08 var(--display);
+  letter-spacing: -.039em;
+}
+
+.project-section h3.title {
+  margin: 2rem 0 .75rem;
+  font: 400 clamp(1.4rem, 2.5vw, 2.05rem)/1.16 var(--display);
+  letter-spacing: -.027em;
+}
+
+.project-section h2 + h3.title {
+  margin-top: 0;
+}
+
+.project-section h4.title {
+  margin: 1.475rem 0 .75rem;
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.project-section .content {
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.project-section .content strong,
+.project-section .content b {
+  color: var(--ink);
+}
+
+.project-section .has-text-justified {
+  text-align: start !important;
+}
+
+.abstract-layout {
+  display: grid;
+  grid-template-columns: minmax(10rem, 1fr) minmax(0, 3fr);
+  gap: clamp(1rem, 4vw, 3rem);
+  text-align: left;
+}
+
+.abstract-layout .content {
+  max-width: 74ch;
+  margin: 0;
+}
+
+.abstract-layout .content > span:empty {
+  height: .6rem;
+}
+
+.research-media {
+  display: grid;
+  place-items: center;
+}
+
+.research-media img,
+.research-media video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.research-media img {
+  max-width: 62rem;
+}
+
+.research-media + .content {
+  max-width: 87ch;
+  margin-top: .8rem;
+  font-size: .95rem;
+}
+
+.theorem-excerpt {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  grid-template-rows: auto 1fr;
+  gap: .55rem clamp(1.1rem, 2.55vw, 2.15rem);
+  padding-block: 1.4rem;
+  border-top: 1px solid var(--line);
+}
+
+.project-section .theorem-excerpt h3 {
+  margin: 0;
+  font-size: clamp(1.25rem, 2.12vw, 1.85rem);
+}
+
+.theorem-excerpt .content {
+  grid-column: 1;
+  margin: 0;
+  font-size: .875rem;
+  line-height: 1.65;
+}
+
+/* Match the background baked into the three original theorem images. */
+.theorem-excerpt__plate {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: start;
+  min-width: 0;
+  overflow-x: auto;
+  padding: .65rem;
+  border-inline-start: 2px solid var(--accent);
+  background: #f2f2f2;
+  overscroll-behavior-inline: contain;
+  scrollbar-color: #96968d #f2f2f2;
+}
+
+.theorem-excerpt__plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-section--experiments h3.title:not(:first-of-type) {
+  margin-top: clamp(2.15rem, 4.75vw, 4rem);
+  padding-top: clamp(1.55rem, 2.8vw, 2.3rem);
+  border-top: 1px solid var(--line);
+}
+
+.project-section--experiments .column {
+  min-width: 0;
+}
+
+.project-section--experiments .video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .85rem;
+  margin: .85rem 0 1.75rem;
+}
+
+.video-grid > .column {
+  width: auto;
+  padding: 0;
+}
+
+.video-grid .content {
+  display: flex;
+  flex-direction: column;
+}
+
+.video-grid h4.title {
+  order: 1;
+  margin: 0;
+  padding-top: .6rem;
+  font-size: .875rem;
+}
+
+.video-grid .small-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  border-radius: 0;
+  background: #171917;
+  object-fit: contain;
+}
+
+.project-section--bibtex pre {
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 1.2rem;
+  border-inline-start: 2px solid var(--ink);
+  background: var(--wash);
+  color: var(--ink);
+  font-size: .855rem;
+  line-height: 1.65;
+}
+
+.project-footer.footer {
+  padding: 2.2rem var(--page-gutter) 1.2rem;
+  background: var(--wash);
+  color: var(--muted);
+  font-size: .875rem;
+  text-align: center;
+}
+
+.project-footer a {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+@media (max-width: 48rem) {
+  .project-masthead__identity {
+    flex-direction: column;
+    gap: .3rem;
+  }
+
+  .project-masthead__feature {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    padding-block: 1.9rem 1.2rem;
+  }
+
+  .publication-title {
+    font-size: clamp(2.7rem, 8vw, 4rem);
+    text-wrap: wrap;
+  }
+
+  .publication-conference {
+    margin-bottom: .65rem;
+  }
+
+  .abstract-layout {
+    display: block;
+  }
+
+  .theorem-excerpt {
+    display: flex;
+    flex-direction: column;
+    gap: .7rem;
+  }
+
+  .theorem-excerpt__plate {
+    align-self: stretch;
+  }
+
+  .project-section--experiments .video-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .75rem;
+  }
+}
+
+@media (max-width: 40rem) {
+  .theorem-excerpt__plate img {
+    min-width: 36rem;
+  }
+}
